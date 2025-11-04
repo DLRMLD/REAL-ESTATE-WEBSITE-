@@ -1,0 +1,650 @@
+locality,year,price
+Thane East,2025,18700
+Andheri East,2025,30150
+Andheri West,2025,37750
+Dahisar,2025,24500
+Bandra West,2025,60950
+Santacruz East,2025,32850
+Santacruz West,2025,55000
+Jogeshwari East,2025,30000
+Jogeshwari West,2025,28550
+Colaba,2025,49500
+Byculla East,2025,52600
+Worli,2025,66350
+Powai,2025,37650
+Ghatkopar East,2025,29700
+Ghatkopar West,2025,27300
+Chembur,2025,31850
+Lower Parel,2025,53000
+Versova,2025,37750
+Vile Parle East,2025,41050
+Vile Parle West,2025,51600
+Mira Road,2025,15800
+Vasai,2025,9350
+Virar,2025,8700
+Naigaon East,2025,8500
+Dadar East,2025,45500
+Dadar West,2025,52600
+Matunga,2025,50000
+Malabar Hill,2025,77000
+Mulund,2025,27250
+Marine Drive,2025,80850
+Mahalaxmi,2025,60000
+Khar,2025,57500
+Sion East,2025,37050
+Sion West,2025,38450
+Borivali East,2025,29350
+Borivali West,2025,30700
+Goregaon East,2025,31250
+Goregaon West,2025,31350
+Vashi,2025,28350
+Ulwe,2025,14000
+Kharghar,2025,17100
+New Panvel,2025,12000
+Sanpada,2025,29300
+Kamothe,2025,13350
+Mazgaon,2025,42000
+Govandi,2025,23700
+Bhandup East,2025,23200
+Bhandup West,2025,23200
+Kurla East,2025,23650
+Kurla West,2025,25650
+Sewri,2025,43750
+Kandivali East,2025,28350
+Kandivali West,2025,26650
+Malad East,2025,27100
+Malad West,2025,26700
+Marol,2025,27800
+Sakinaka,2025,25800
+Oshiwara,2025,31500
+Lokhandwala,2025,43350
+Thane East,2024,18250
+Andheri East,2024,28650
+Andheri West,2024,35650
+Dahisar,2024,23750
+Bandra West,2024,57900
+Santacruz East,2024,32000
+Santacruz West,2024,54050
+Jogeshwari East,2024,27300
+Jogeshwari West,2024,27050
+Colaba,2024,47200
+Byculla East,2024,48700
+Worli,2024,61800
+Powai,2024,35650
+Ghatkopar East,2024,29100
+Ghatkopar West,2024,26900
+Chembur,2024,31600
+Lower Parel,2024,50000
+Versova,2024,35650
+Vile Parle East,2024,41300
+Vile Parle West,2024,52250
+Mira Road,2024,15000
+Vasai,2024,9150
+Virar,2024,7500
+Naigaon East,2024,9200
+Dadar East,2024,44550
+Dadar West,2024,49900
+Matunga,2024,47850
+Malabar Hill,2024,74100
+Mulund,2024,26550
+Marine Drive,2024,68750
+Mahalaxmi,2024,53450
+Khar,2024,58350
+Sion East,2024,38350
+Sion West,2024,25850
+Borivali East,2024,30350
+Borivali West,2024,28700
+Goregaon East,2024,30500
+Goregaon West,2024,30750
+Vashi,2024,26550
+Ulwe,2024,13350
+Kharghar,2024,15800
+New Panvel,2024,11300
+Sanpada,2024,25800
+Kamothe,2024,12800
+Mazgaon,2024,40350
+Govandi,2024,24300
+Bhandup East,2024,21450
+Bhandup West,2024,22600
+Kurla East,2024,23100
+Kurla West,2024,24350
+Sewri,2024,40050
+Kandivali East,2024,26600
+Kandivali West,2024,23950
+Malad East,2024,26000
+Malad West,2024,24750
+Marol,2024,26950
+Sakinaka,2024,24050
+Oshiwara,2024,32100
+Lokhandwala,2024,37500
+Thane East,2023,17150
+Andheri East,2023,27300
+Andheri West,2023,34700
+Dahisar,2023,24500
+Bandra West,2023,54550
+Santacruz East,2023,31150
+Santacruz West,2023,46850
+Jogeshwari East,2023,29100
+Jogeshwari West,2023,26900
+Colaba,2023,45650
+Byculla East,2023,41300
+Worli,2023,54600
+Powai,2023,31000
+Ghatkopar East,2023,25850
+Ghatkopar West,2023,26950
+Chembur,2023,29450
+Lower Parel,2023,49200
+Versova,2023,34700
+Vile Parle East,2023,40000
+Vile Parle West,2023,42850
+Mira Road,2023,14000
+Vasai,2023,8600
+Virar,2023,7350
+Naigaon East,2023,9000
+Dadar East,2023,38500
+Dadar West,2023,52050
+Matunga,2023,45750
+Malabar Hill,2023,72150
+Mulund,2023,24450
+Marine Drive,2023,60850
+Mahalaxmi,2023,54000
+Khar,2023,56100
+Sion East,2023,33500
+Sion West,2023,30600
+Borivali East,2023,26900
+Borivali West,2023,27850
+Goregaon East,2023,27950
+Goregaon West,2023,25950
+Vashi,2023,21850
+Ulwe,2023,13200
+Kharghar,2023,15000
+New Panvel,2023,10700
+Sanpada,2023,22750
+Kamothe,2023,12500
+Mazgaon,2023,34950
+Govandi,2023,23400
+Bhandup East,2023,24900
+Bhandup West,2023,22250
+Kurla East,2023,22500
+Kurla West,2023,24550
+Sewri,2023,40200
+Kandivali East,2023,25000
+Kandivali West,2023,23000
+Malad East,2023,25000
+Malad West,2023,24400
+Marol,2023,25950
+Sakinaka,2023,22450
+Oshiwara,2023,26300
+Lokhandwala,2023,37800
+Thane East,2022,15500
+Andheri East,2022,26850
+Andheri West,2022,33900
+Dahisar,2022,21600
+Bandra West,2022,53550
+Santacruz East,2022,30600
+Santacruz West,2022,48450
+Jogeshwari East,2022,32650
+Jogeshwari West,2022,24700
+Colaba,2022,45250
+Byculla East,2022,45250
+Worli,2022,52450
+Powai,2022,30500
+Ghatkopar East,2022,27450
+Ghatkopar West,2022,27750
+Chembur,2022,27000
+Lower Parel,2022,45000
+Versova,2022,33900
+Vile Parle East,2022,40000
+Vile Parle West,2022,45000
+Mira Road,2022,13650
+Vasai,2022,7950
+Virar,2022,7550
+Naigaon East,2022,8400
+Dadar East,2022,43500
+Dadar West,2022,48600
+Matunga,2022,44950
+Malabar Hill,2022,71450
+Mulund,2022,23600
+Marine Drive,2022,67400
+Mahalaxmi,2022,51400
+Khar,2022,53550
+Sion East,2022,32750
+Sion West,2022,25050
+Borivali East,2022,25900
+Borivali West,2022,23650
+Goregaon East,2022,26350
+Goregaon West,2022,26350
+Vashi,2022,20400
+Ulwe,2022,12500
+Kharghar,2022,14450
+New Panvel,2022,11050
+Sanpada,2022,22550
+Kamothe,2022,11900
+Mazgaon,2022,38000
+Govandi,2022,24650
+Bhandup East,2022,24350
+Bhandup West,2022,21750
+Kurla East,2022,20250
+Kurla West,2022,24000
+Sewri,2022,44450
+Kandivali East,2022,23200
+Kandivali West,2022,22750
+Malad East,2022,23000
+Malad West,2022,24350
+Marol,2022,26650
+Sakinaka,2022,23400
+Oshiwara,2022,26850
+Lokhandwala,2022,32950
+Thane East,2021,19800
+Andheri East,2021,24900
+Andheri West,2021,34300
+Dahisar,2021,21450
+Bandra West,2021,52950
+Santacruz East,2021,31500
+Santacruz West,2021,52000
+Jogeshwari East,2021,27750
+Jogeshwari West,2021,23850
+Colaba,2021,46050
+Byculla East,2021,50150
+Worli,2021,50000
+Powai,2021,29200
+Ghatkopar East,2021,26850
+Ghatkopar West,2021,27750
+Chembur,2021,25850
+Lower Parel,2021,44500
+Versova,2021,34300
+Vile Parle East,2021,39900
+Vile Parle West,2021,41150
+Mira Road,2021,12900
+Vasai,2021,7900
+Virar,2021,7650
+Naigaon East,2021,7750
+Dadar East,2021,40300
+Dadar West,2021,48150
+Matunga,2021,45300
+Malabar Hill,2021,84850
+Mulund,2021,24250
+Marine Drive,2021,60600
+Mahalaxmi,2021,47050
+Khar,2021,53450
+Sion East,2021,38250
+Sion West,2021,35000
+Borivali East,2021,23100
+Borivali West,2021,25100
+Goregaon East,2021,23900
+Goregaon West,2021,25450
+Vashi,2021,19850
+Ulwe,2021,12350
+Kharghar,2021,14100
+New Panvel,2021,11150
+Sanpada,2021,21050
+Kamothe,2021,11200
+Mazgaon,2021,32000
+Govandi,2021,25450
+Bhandup East,2021,23600
+Bhandup West,2021,20200
+Kurla East,2021,21550
+Kurla West,2021,26300
+Sewri,2021,36650
+Kandivali East,2021,22550
+Kandivali West,2021,20700
+Malad East,2021,22200
+Malad West,2021,23150
+Marol,2021,24400
+Sakinaka,2021,21150
+Oshiwara,2021,23300
+Lokhandwala,2021,32600
+Thane East,2020,18300
+Andheri East,2020,26100
+Andheri West,2020,32350
+Dahisar,2020,21200
+Bandra West,2020,53250
+Santacruz East,2020,29300
+Santacruz West,2020,47800
+Jogeshwari East,2020,32000
+Jogeshwari West,2020,24350
+Colaba,2020,47050
+Byculla East,2020,40000
+Worli,2020,50000
+Powai,2020,28700
+Ghatkopar East,2020,27100
+Ghatkopar West,2020,27450
+Chembur,2020,27500
+Lower Parel,2020,44250
+Versova,2020,32350
+Vile Parle East,2020,40000
+Vile Parle West,2020,42850
+Mira Road,2020,12700
+Vasai,2020,8350
+Virar,2020,7250
+Naigaon East,2020,7400
+Dadar East,2020,41750
+Dadar West,2020,46850
+Matunga,2020,45000
+Malabar Hill,2020,72000
+Mulund,2020,23700
+Marine Drive,2020,60000
+Mahalaxmi,2020,54300
+Khar,2020,53650
+Sion East,2020,31450
+Sion West,2020,36250
+Borivali East,2020,24000
+Borivali West,2020,25400
+Goregaon East,2020,25400
+Goregaon West,2020,25500
+Vashi,2020,19450
+Ulwe,2020,11800
+Kharghar,2020,13300
+New Panvel,2020,10400
+Sanpada,2020,20700
+Kamothe,2020,10650
+Mazgaon,2020,40900
+Govandi,2020,21200
+Bhandup East,2020,21550
+Bhandup West,2020,21500
+Kurla East,2020,22900
+Kurla West,2020,23150
+Sewri,2020,40100
+Kandivali East,2020,23150
+Kandivali West,2020,21350
+Malad East,2020,22050
+Malad West,2020,22400
+Marol,2020,26000
+Sakinaka,2020,22200
+Oshiwara,2020,25000
+Lokhandwala,2020,33500
+Thane East,2019,17100
+Andheri East,2019,25800
+Andheri West,2019,33550
+Dahisar,2019,21050
+Bandra West,2019,57000
+Santacruz East,2019,29650
+Santacruz West,2019,52350
+Jogeshwari East,2019,31450
+Jogeshwari West,2019,24450
+Colaba,2019,60650
+Byculla East,2019,44450
+Worli,2019,53850
+Powai,2019,28850
+Ghatkopar East,2019,29050
+Ghatkopar West,2019,28350
+Chembur,2019,28150
+Lower Parel,2019,45600
+Versova,2019,33350
+Vile Parle East,2019,39950
+Vile Parle West,2019,45050
+Mira Road,2019,12400
+Vasai,2019,8200
+Virar,2019,7200
+Naigaon East,2019,8200
+Dadar East,2019,45000
+Dadar West,2019,50000
+Matunga,2019,47000
+Malabar Hill,2019,76200
+Mulund,2019,23500
+Marine Drive,2019,62550
+Mahalaxmi,2019,50950
+Khar,2019,58500
+Sion East,2019,42000
+Sion West,2019,37150
+Borivali East,2019,23700
+Borivali West,2019,24550
+Goregaon East,2019,26650
+Goregaon West,2019,26100
+Vashi,2019,19250
+Ulwe,2019,12050
+Kharghar,2019,12700
+New Panvel,2019,10600
+Sanpada,2019,20700
+Kamothe,2019,10550
+Mazgaon,2019,42350
+Govandi,2019,21700
+Bhandup East,2019,20950
+Bhandup West,2019,21800
+Kurla East,2019,22100
+Kurla West,2019,24200
+Sewri,2019,44000
+Kandivali East,2019,22500
+Kandivali West,2019,22500
+Malad East,2019,23600
+Malad West,2019,22800
+Marol,2019,25600
+Sakinaka,2019,22850
+Oshiwara,2019,28200
+Lokhandwala,2019,32300
+Thane East,2018,16450
+Andheri East,2018,25250
+Andheri West,2018,37500
+Dahisar,2018,20750
+Bandra West,2018,57400
+Santacruz East,2018,30000
+Santacruz West,2018,52950
+Jogeshwari East,2018,32350
+Jogeshwari West,2018,24850
+Colaba,2018,49350
+Byculla East,2018,46650
+Worli,2018,56400
+Powai,2018,29450
+Ghatkopar East,2018,26550
+Ghatkopar West,2018,28400
+Chembur,2018,28000
+Lower Parel,2018,47900
+Versova,2018,37500
+Vile Parle East,2018,38950
+Vile Parle West,2018,46650
+Mira Road,2018,11650
+Vasai,2018,7400
+Virar,2018,6700
+Naigaon East,2018,6800
+Dadar East,2018,45750
+Dadar West,2018,50700
+Matunga,2018,49500
+Malabar Hill,2018,73150
+Mulund,2018,23950
+Marine Drive,2018,63850
+Mahalaxmi,2018,50500
+Khar,2018,54950
+Sion East,2018,31400
+Sion West,2018,38300
+Borivali East,2018,22850
+Borivali West,2018,24550
+Goregaon East,2018,26400
+Goregaon West,2018,24800
+Vashi,2018,18100
+Ulwe,2018,10750
+Kharghar,2018,12250
+New Panvel,2018,10650
+Sanpada,2018,19500
+Kamothe,2018,10000
+Mazgaon,2018,40150
+Govandi,2018,23600
+Bhandup East,2018,21650
+Bhandup West,2018,22850
+Kurla East,2018,23600
+Kurla West,2018,21750
+Sewri,2018,46150
+Kandivali East,2018,23000
+Kandivali West,2018,21250
+Malad East,2018,22600
+Malad West,2018,21600
+Marol,2018,25200
+Sakinaka,2018,22450
+Oshiwara,2018,23500
+Lokhandwala,2018,31800
+Thane East,2017,15500
+Andheri East,2017,24500
+Andheri West,2017,32500
+Dahisar,2017,20450
+Bandra West,2017,62850
+Santacruz East,2017,31350
+Santacruz West,2017,50000
+Jogeshwari East,2017,29600
+Jogeshwari West,2017,19350
+Colaba,2017,47600
+Byculla East,2017,48850
+Worli,2017,53450
+Powai,2017,28400
+Ghatkopar East,2017,26900
+Ghatkopar West,2017,27150
+Chembur,2017,28200
+Lower Parel,2017,50000
+Versova,2017,32500
+Vile Parle East,2017,39750
+Vile Parle West,2017,47900
+Mira Road,2017,10850
+Vasai,2017,6500
+Virar,2017,6300
+Naigaon East,2017,6200
+Dadar East,2017,45900
+Dadar West,2017,50100
+Matunga,2017,49750
+Malabar Hill,2017,87100
+Mulund,2017,22850
+Marine Drive,2017,64000
+Mahalaxmi,2017,52000
+Khar,2017,55000
+Sion East,2017,33150
+Sion West,2017,46600
+Borivali East,2017,23000
+Borivali West,2017,23100
+Goregaon East,2017,24600
+Goregaon West,2017,24800
+Vashi,2017,18100
+Ulwe,2017,8900
+Kharghar,2017,11950
+New Panvel,2017,9350
+Sanpada,2017,17900
+Kamothe,2017,9900
+Mazgaon,2017,37800
+Govandi,2017,27200
+Bhandup East,2017,19600
+Bhandup West,2017,21650
+Kurla East,2017,22000
+Kurla West,2017,25850
+Sewri,2017,46300
+Kandivali East,2017,21600
+Kandivali West,2017,17900
+Malad East,2017,22600
+Malad West,2017,22250
+Marol,2017,25050
+Sakinaka,2017,20650
+Oshiwara,2017,22100
+Lokhandwala,2017,20000
+Thane East,2016,14300
+Andheri East,2016,27950
+Andheri West,2016,30250
+Dahisar,2016,19250
+Bandra West,2016,58750
+Santacruz East,2016,29250
+Santacruz West,2016,50000
+Jogeshwari East,2016,33700
+Jogeshwari West,2016,25000
+Colaba,2016,52850
+Byculla East,2016,47950
+Worli,2016,58450
+Powai,2016,26500
+Ghatkopar East,2016,27400
+Ghatkopar West,2016,29200
+Chembur,2016,29050
+Lower Parel,2016,49250
+Versova,2016,30250
+Vile Parle East,2016,40000
+Vile Parle West,2016,41350
+Mira Road,2016,11250
+Vasai,2016,6850
+Virar,2016,6150
+Naigaon East,2016,6150
+Dadar East,2016,41600
+Dadar West,2016,51850
+Matunga,2016,50150
+Malabar Hill,2016,78800
+Mulund,2016,21850
+Marine Drive,2016,64700
+Mahalaxmi,2016,56300
+Khar,2016,53700
+Sion East,2016,25450
+Sion West,2016,32500
+Borivali East,2016,22550
+Borivali West,2016,21600
+Goregaon East,2016,25400
+Goregaon West,2016,24650
+Vashi,2016,16450
+Ulwe,2016,8650
+Kharghar,2016,13100
+New Panvel,2016,9350
+Sanpada,2016,16100
+Kamothe,2016,9550
+Mazgaon,2016,42800
+Govandi,2016,23100
+Bhandup East,2016,21600
+Bhandup West,2016,21250
+Kurla East,2016,20250
+Kurla West,2016,23100
+Sewri,2016,51450
+Kandivali East,2016,22100
+Kandivali West,2016,20000
+Malad East,2016,22850
+Malad West,2016,22450
+Marol,2016,26900
+Sakinaka,2016,19500
+Oshiwara,2016,14050
+Lokhandwala,2016,34400
+Thane East,2015,15000
+Andheri East,2015,23650
+Andheri West,2015,27400
+Dahisar,2015,19400
+Bandra West,2015,60000
+Santacruz East,2015,29400
+Santacruz West,2015,49500
+Jogeshwari East,2015,34450
+Jogeshwari West,2015,20550
+Colaba,2015,46250
+Byculla East,2015,48600
+Worli,2015,55950
+Powai,2015,24650
+Ghatkopar East,2015,25700
+Ghatkopar West,2015,27850
+Chembur,2015,26300
+Lower Parel,2015,32950
+Versova,2015,27400
+Vile Parle East,2015,38900
+Vile Parle West,2015,45250
+Mira Road,2015,12100
+Vasai,2015,7200
+Virar,2015,6750
+Naigaon East,2015,6500
+Dadar East,2015,44700
+Dadar West,2015,42950
+Matunga,2015,50000
+Malabar Hill,2015,82600
+Mulund,2015,22150
+Marine Drive,2015,64350
+Mahalaxmi,2015,65000
+Khar,2015,56000
+Sion East,2015,28850
+Sion West,2015,28600
+Borivali East,2015,20650
+Borivali West,2015,22350
+Goregaon East,2015,24400
+Goregaon West,2015,27200
+Vashi,2015,14400
+Ulwe,2015,8000
+Kharghar,2015,14700
+New Panvel,2015,8600
+Sanpada,2015,18900
+Kamothe,2015,9400
+Mazgaon,2015,44550
+Govandi,2015,28900
+Bhandup East,2015,20950
+Bhandup West,2015,21350
+Kurla East,2015,19300
+Kurla West,2015,19000
+Sewri,2015,46450
+Kandivali East,2015,19700
+Kandivali West,2015,21550
+Malad East,2015,23400
+Malad West,2015,21050
+Marol,2015,24300
+Sakinaka,2015,19250
+Oshiwara,2015,20900
+Lokhandwala,2015,32250
